@@ -1,0 +1,11 @@
+<h3>Todo List</h3>
+
+<ng-container *ngFor="let todoItem of todoItems; trackBy: trackById">
+
+    <!-- {{ todoItem | json}} -->
+      <ul>
+        <li>
+            <app-todo-item [todoItemIP]="todoItem"></app-todo-item>
+        </li>
+      </ul>
+</ng-container>
